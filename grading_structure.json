@@ -1,0 +1,45 @@
+{
+    "grading_weights": {
+        "P1": 0.05,
+        "P2": 0.1,
+        "P3": 0.15,
+        "CC": 0.2,
+        "Final": 0.5
+    },
+    "entry_course_weights": {
+        "2_hour_course": {
+            "French_Final_Grade": 0.95,
+            "Entry_Course_Grade": 0.05
+        },
+        "4_hour_course": {
+            "French_Final_Grade": 0.9,
+            "Entry_Course_Grade": 0.1
+        }
+    },
+    "final_exam_eligibility": {
+        "formula": "P1*0.05 + P2*0.10 + P3*0.15 + CC*0.20 > 25",
+        "condition": "Student is eligible for final exam if the result is greater than 25"
+    },
+    "pass_conditions": {
+        "French_Final_Grade": ">= 50",
+        "Year_End_Grade": ">= 50",
+        "Note": "If either grade is below 50, student must take the September make-up exam"
+    },
+    "aliases": {
+        "P1": "Period 1 (November)",
+        "P2": "Period 2 (January)",
+        "P3": "Period 3 (April)",
+        "CC": "Continuous Control"
+    },
+    "notes": [
+        "Tablo ve Notlama Bilgisi",
+        "Aşağıda, notlama sistemini gösteren tablo yer almaktadır:",
+        "Notlama yüz (100) üzerinden, aşağıdaki tabloda belirtilen ağırlıklara göre tam sayı olarak yapılır:\n\nYılsonu Fransızca Başarı Notu Hesaplaması:\n1. Arasınav (Kasım) : %5\n2. Arasınav (Ocak) : %10\n3. Arasınav (Nisan) :%15 \nYıllık Sürekli Kontrol : %20 \nHaziran Final Sınavı : %50\nYılsonu Fransızca Başarı Notu : /100",
+        "1. Arasınav (Kasım): Periyod 1 veya P1 olarak da adlandırılabilir.",
+        "2. Arasınav (Ocak): Periyod 2 veya P2 olarak da adlandırılabilir.",
+        "3. Arasınav (Nisan): Periyod 3 veya P3 olarak da adlandırılabilir. \nYıllık Sürekli Kontrol: Control Continu veya CC olarak da adlandırılabilir.\n\nİkinci dönemde, tüm öğrenciler bölüm hocası tarafından yönetilen alana giriş dersi alacaktır.\nBu ders, esas alana bağlı dilsel temeli verdiği için, bir sonraki yıl bölüme hazırlanmak bakımından temel niteliktedir.\n\nVe bu dersler şu şekilde notlanacaktır:\n\n2 saatlik ders :\n\nYılsonu Fransızca Başarı Notu : %95\nAlana Giriş Ders Notu : %5\nYılsonu Başarı Notu : /100\n\nMühendislik ve Teknoloji Bölümleri ve Matematik Bölümleri için, bu dersler 4 saattir ve şu şekilde notlanır:\n\n4 saatlik ders : \n\nYılsonu Fransızca Başarı Notu : %90\nAlana Giriş Ders Notu : %10\nYılsonu Başarı Notu : /100\n\n\nP1x0.05 + P2x0.1 + P3x0.15 + CCx0.2 > 25 olursa finale girmeye hak kazanılır.",
+        "Lisans Öğretiminin 1. Sınıfına Geçiş Koşulları:",
+        "Öğrencinin, hazırlık sınıfından lisans birinci sınıfa geçebilmesi için haziran final sınavı notu ile yılsonu başarı notunun (Fransızca dersi ve alana giriş dersi dâhil) her ikisinin de 100 üzerinden 50 veya üzeri olması gerekir. Aksi takdirde, eylül ayındaki bütünleme sınavına girer.",
+        "Haziran final sınavı notu ≥ 50/100 ve Yılsonu başarı notu ≥ 50/100"
+    ]
+}
